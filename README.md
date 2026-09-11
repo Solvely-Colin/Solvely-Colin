@@ -1,3 +1,5 @@
+[![Colin Johnson — I build in the open. Explore colin.place.](assets/colin-header.png)](https://colin.place/)
+
 # Hey, I'm Colin.
 
 **I build in the open. Sometimes the site talks back.**
