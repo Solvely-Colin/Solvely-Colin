@@ -1,4 +1,10 @@
-[![Colin Johnson — I build in the open. Explore colin.place.](assets/colin-header.png)](https://colin.place/)
+<a href="https://colin.place/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/colin-header-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/colin-header.png">
+    <img src="assets/colin-header.png" alt="Colin Johnson — I build in the open. Explore colin.place." width="100%">
+  </picture>
+</a>
 
 # Hey, I'm Colin.
 
