@@ -1,39 +1,32 @@
-<p align="center">
-  <img src="banner.svg" alt="terminal banner" width="100%" />
-</p>
+# Hey, I'm Colin.
 
-# Hey, I'm Colin
+**I build in the open. Sometimes the site talks back.**
 
-Founder of **[Solvely](https://solvely.net)** — a HubSpot partner that builds apps and integrations. I run CRM at **Youth Enrichment Brands** as a Sr Manager and build the tools I wish existed through Solvely.
+Open-source maintainer, founder of [Solvely](https://solvely.net), and Senior Manager, CRM at **Youth Enrichment Brands**. By day, I build HubSpot apps, integrations, and lifecycle automation across four franchise brands. Around that, I build tools for agents, contribute to the communities around them, and see how far an idea can go.
 
----
+## [Step inside colin.place ↗](https://colin.place/)
 
-## What I'm working on
+My personal site is also an experiment: live GitHub activity lights up an infinity loop, a model rewrites my About from what I'm shipping, and the page gets stranger the longer you stay. Agent sessions build and deploy it; I approve what ships. [See the source](https://github.com/Solvely-Colin/colin-place).
 
-**[Radius](https://solvely.net/apps/radius)** — Geographic contact segmentation for HubSpot. Draw a circle on a map, get a contact list. Currently in waitlist.
+## What I'm building
 
-**[Quorum](https://github.com/Solvely-Colin/Quorum)** — Open source multi-AI deliberation framework. Multiple models debate your question, critique each other, and vote. CLI and npm package.
+### [ClawOS](https://github.com/Solvely-Colin/ClawOS) · An OS with an agent at the controls
 
-```bash
-npx quorum-ai ask "Should we use microservices or a monolith?"
-```
+An experimental Arch-based OS with OpenClaw as its primary agent interface. A real agent has edited and deployed runtime code from inside a fresh VM, with checkpointed deployment, file-level rollback, and conversation continuity tested.
 
-**[askquorum.ai](https://askquorum.ai)** — Hosted version of Quorum. Sign up and run deliberations from the browser.
+**Public, experimental, and unreleased. Verified in VMs only.** [Follow the build](https://github.com/Solvely-Colin/ClawOS#verified-on-a-fresh-vm).
 
-**[Solvely Launchpad](https://github.com/Solvely-Colin/solvely-launchpad)** — Adoption-first CI/CD toolkit for OSS maintainers. Preset-based workflows, policy-as-code, and PR feedback that developers actually read.
+| Project | The idea |
+| --- | --- |
+| **[Tidebroker](https://github.com/Solvelyllc/Tidebroker)** | Connect OpenClaw to the right Google Workspace account while keeping credentials in an isolated worker. Every operation has an exact account binding; Calendar changes and Gmail sends require approval. |
+| **[Quorum](https://github.com/Solvely-Colin/Quorum)** | Give models a room to disagree. Multiple AI providers debate, critique, and vote, then synthesize an answer with a minority report. Available through a CLI and MCP server. |
+| **[SpecIt](https://github.com/Solvely-Colin/SpecIt)** | Describe your project once. An adaptive terminal interview turns it into a structured `.spec` file you can export to different AI coding tools. |
 
-```bash
-npx solvely-launchpad init --preset node-lib --yes
-```
+## Open source is a team sport
 
----
+- **[OpenClaw](https://github.com/openclaw/openclaw)** — Volunteer maintainer. Recent merged work includes unified iOS chat and voice, clearer composer controls, and Workboard improvements. I also review PRs, onboard contributors, and build QA evidence infrastructure: a gallery, repeatable scenarios, and CI smoke checks. [My contributions](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3ASolvely-Colin+is%3Amerged).
+- **[Open GSD](https://github.com/open-gsd)** — Community admin and maintainer, from the original get-shit-done community into Open GSD. Work across gsd-core, gsd-pi, and gsd-browser spans browser automation, MCP, release tooling, and replayable evidence. [Browser work](https://github.com/open-gsd/gsd-browser/pulls?q=is%3Apr+author%3ASolvely-Colin+is%3Amerged).
 
-## Other projects
+I like ambitious experiments and fixes someone else can reproduce. If you're working on agent tooling, open source, or a stubborn integration, say hi.
 
-**[get-shit-done](https://github.com/gsd-build/get-shit-done)** — Meta-prompting and spec-driven dev system for Claude Code and OpenCode. Maintainer.
-
----
-
-## Links
-
-[solvely.net](https://solvely.net) · [@kidlionnn](https://x.com/kidlionnn) · colin@solvely.net
+**[colin.place](https://colin.place/)** · [Solvely](https://solvely.net) · [@colinsolvely](https://x.com/colinsolvely) · [LinkedIn](https://www.linkedin.com/in/colin-w-johnson/) · [hello@colin.place](mailto:hello@colin.place)
