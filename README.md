@@ -10,7 +10,7 @@
 
 **I build in the open. Sometimes the site talks back.**
 
-Open-source maintainer, founder of [Solvely](https://solvely.net), and Senior Manager, CRM at **Youth Enrichment Brands**. By day, I build HubSpot apps, integrations, and lifecycle automation across four franchise brands. Around that, I build tools for agents, contribute to the communities around them, and see how far an idea can go.
+Open-source maintainer. By day, I build HubSpot apps, integrations, and lifecycle automation across four franchise brands. Around that, I build tools for agents, contribute to the communities around them, and see how far an idea can go.
 
 ## [Step inside colin.place ↗](https://colin.place/)
 
